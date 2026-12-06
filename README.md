@@ -11,7 +11,7 @@ Formulário web para coleta de disponibilidades do **Ministério de Evangelismo 
 - Calendário interativo com destaque nos dias de evangelismo
 - Disponibilidade por turno: quartas (18h–19h30), sábados e domingos (17h–18h30)
 - Opção de marcar indisponibilidade total no mês
-- Janela de envio automática: liberada do dia **22** ao **28**; encerrada a partir do dia **29**
+- Janela de envio automática: liberada do dia **22** ao **28**; encerrada a partir do dia **29** (exceção: dezembro/2026 liberado a partir do dia 6, sem encerramento)
 - Sincronização em tempo real dos nomes já utilizados (polling a cada 60 s)
 - Backend com fallback JSONP para maior compatibilidade
 
